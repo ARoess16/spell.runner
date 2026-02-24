@@ -1,0 +1,5 @@
+export { BootScene } from './BootScene'
+export { GameOverScene } from './GameOverScene'
+export { GameScene } from './GameScene'
+export { MainMenuScene } from './MainMenuScene'
+export { PreloadScene } from './PreloadScene'
